@@ -2,6 +2,12 @@
 
 > High-precision Market Profile and TPO analysis for Nifty using **Auction Market Theory (AMT)** principles, enhanced by a **RAG knowledge base** built from James Dalton's *Mind Over Markets* and the CME Market Profile Handbook.
 
+## 🎬 Watch the Full Walkthrough
+
+[![Watch on YouTube](https://img.youtube.com/vi/we2hbQDu0Rk/maxresdefault.jpg)](https://www.youtube.com/watch?v=we2hbQDu0Rk)
+
+> 👆 Click the thumbnail to watch the complete setup and usage tutorial on YouTube.
+
 ---
 
 ## 🧠 What This Does
@@ -52,8 +58,8 @@ market-profile-analyzer/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YourUsername/market-profile-analyzer.git
-cd market-profile-analyzer
+git clone https://github.com/beinghorizontal/market_profile_github_repo.git
+cd market_profile_github_repo
 ```
 
 ### 2. Create & Activate Conda Environment
@@ -197,4 +203,12 @@ python skills/market-profile/rag/reindex_rag.py --check
 
 ## 📄 License
 
-Private repository — for personal use only.
+MIT License — free to use, modify, and share with attribution.
+
+---
+
+## 🙏 Credits
+
+- **Author:** [beinghorizontal](https://github.com/beinghorizontal) — [@quantext on YouTube](https://www.youtube.com/@quantext)
+- **Concepts:** James Dalton — *Mind Over Markets*
+- **Market Profile Methodology:** CME Group
