@@ -1,0 +1,25 @@
+# Market Profile Analyzer - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# --- Core Data & Market Data ---
+yfinance>=0.2.30
+pandas>=2.0.0
+numpy>=1.24.0
+
+# --- Charting ---
+matplotlib>=3.7.0
+
+# --- RAG: Vector Database ---
+chromadb>=0.4.0
+
+# --- RAG: Text Embeddings ---
+sentence-transformers>=2.2.0
+
+# --- RAG: Document Processing ---
+langchain>=0.1.0
+langchain-community>=0.0.20
+pypdf>=3.0.0
+
+# --- RAG: Vision Embeddings (ColQwen2) ---
+colpali-engine>=0.2.0
+Pillow>=10.0.0
